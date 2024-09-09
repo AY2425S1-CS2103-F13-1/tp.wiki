@@ -1,4 +1,5 @@
 # Week 5 Action Items
+[Reference](https://nus-cs2103-ay2425s1.github.io/website/admin/tp-w5.html)
 1. Fork the https://github.com/nus-cs2103-AY2425S1/tp repo to team org. (Done by @SeeYangZhi)
 2. Enable the issue tracker. (Done by Yang Zhi)
 3. Enable GitHub Actions. (Done by Yang Zhi)
@@ -11,6 +12,7 @@
 10. Brainstorm a minimum of 20 user stories in total, with each member to add 4-6 user stories into GitHub projects.
 
 # Week 4 Action Items
+[Reference](https://nus-cs2103-ay2425s1.github.io/website/admin/tp-w4.html)
 1. Set up Teams for Weekly Meeting
 2. Confirmation of Project Direction
 3. Set up the collaborative document for project notes.
