@@ -5,3 +5,16 @@
 
 ## Value Proposition
 > SpleetWaise simplifies expense tracking for students, making it easy to split and manage shared costs. By offering a seamless solution to track who owes what, it eliminates the stress and confusion that often come with shared expenses, ensuring clarity and peace of mind for students who use SpleetWaise.
+
+***
+
+# Project Roles and Responsibilities:
+* Team lead: Responsible for overall project coordination.
+* Documentation (short for ‘in charge of documentation’): Responsible for the quality of various project documents.
+* Testing: Ensures the testing of the project is done properly and on time.
+* Code quality: Looks after code quality, ensures adherence to coding standards, etc.
+* Deliverables and deadlines: Ensure project deliverables are done on time and in the right format.
+* Integration: In charge of versioning of the code, maintaining the code repository, and integrating various parts of the software to create a whole.
+* Scheduling and tracking: In charge of defining, assigning, and tracking project tasks.
+* [Tool ABC] expert: e.g. IntelliJ expert, Git expert, etc. Helps other team members with matters related to the specific tool.
+* In charge of [Component XYZ]: e.g. In charge of Model, UI, Storage, etc. Note that being in charge of a component doesn't mean you are the only one who should be modifying that component. Rather, you are the one who's expected to, know that component best, review changes done to that component in v1.5-v1.6, act as the gatekeeper of its quality, help others when they face difficulties while modifying that component etc.
