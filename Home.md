@@ -1,5 +1,7 @@
 # **SpleetWaise**
 
+[Link to User Stories](https://github.com/orgs/AY2425S1-CS2103-F13-1/projects/2/views/1)
+
 ## Target Users: 
 > Tech-savvy students looking to track shared expenses and manage who owes what.
 
