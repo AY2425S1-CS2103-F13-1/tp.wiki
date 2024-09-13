@@ -1,3 +1,6 @@
+# Week 6 Action Items
+1. Based on your user stories selected previously, conceptualize the MVP in the form of a feature list.
+
 # Week 5 Action Items
 [Reference](https://nus-cs2103-ay2425s1.github.io/website/admin/tp-w5.html)
 1. Set up team org and fork the https://github.com/nus-cs2103-AY2425S1/tp repo to team org. (Done by @SeeYangZhi)
