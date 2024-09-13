@@ -1,6 +1,11 @@
 # Week 6 Action Items
 [Reference](https://nus-cs2103-ay2425s1.github.io/website/admin/tp-w6.html)
 1. Based on the user stories selected previously, conceptualise the MVP in the form of a [feature list](https://github.com/AY2425S1-CS2103-F13-1/tp/wiki/2-Feature-List-for-MVP).
+2. Conceptualize the MVP version
+3. Draft the feature specification  Sun, Sep 22nd 23:59
+4. Set up the project repo
+   * Each member is to set up individual forks
+5. Get familiar with the codebase
 
 # Week 5 Action Items
 [Reference](https://nus-cs2103-ay2425s1.github.io/website/admin/tp-w5.html)
