@@ -10,7 +10,7 @@
 5. Expense Summary Report
    > Generate a shareable summary report of all expenses for easy distribution and analysis.
 6. Duplicate Expense Detection
-   > Automatically detect and alert users when duplicate transactions are entered.
+   > Automatically detect and alert users when duplicate transactions are entered. Two transactions are considered duplicates if all parameters match. The user is alerted but can still proceed.
 7. Recurring Transaction
    > Enable users to automate recurring payments or transactions (e.g., monthly Spotify subscriptions shared with friends).
 8. Transaction Templates/Shortcuts (Aliasing)
