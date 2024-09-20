@@ -1,6 +1,8 @@
 # Feature List Overall
 - Transaction Management
-   > View, add, edit, and delete individual expense transactions.
+   > add, edit, and delete individual expense transactions.
+- Display Contact Owed Amount
+   > Show how much a specific contact owes in a detailed breakdown.
 - Dashboard Overview
    > Provide users with a summarized view of total spending, outstanding balances, and other metrics.
 - Expense Categories
@@ -17,8 +19,6 @@
    > Allow users to easily access frequently contacted individuals for quicker expense management (e.g., frequent payees or lenders).
 - Spending Category Limits
     > Let users set spending limits for each category to manage their budgets effectively.
-- Contact Owed Amount
-    > Show how much a specific contact owes in a detailed breakdown.
 - Paid/Unpaid Expense Marking
     > Allow users to mark and unmark expenses as paid or unpaid for better tracking.
 ---
