@@ -1,3 +1,12 @@
+# Week 9 Action Items
+Agenda for Week 8 Meeting
+- Transition to Feature Branch Workflow
+- Discussion of issues for week 9 – v1.3 MVP iteration
+  - Add IntelliJ IDEA code style XML, EditorConfig File and Eclipse XML Profile (standardise auto code formatting)
+  - Delete specific transactions (Yang Zhi)
+  - Sean, Yi heng, Gavin, Qianbo to propose issues to take on
+
+
 # Week 6 Action Items
 [Reference](https://nus-cs2103-ay2425s1.github.io/website/admin/tp-w6.html)
 1. Based on the user stories selected previously, conceptualise the MVP in the form of a [feature list](https://github.com/AY2425S1-CS2103-F13-1/tp/wiki/2-Feature-List-and-Specification-for-MVP).
