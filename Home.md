@@ -21,6 +21,10 @@
 * [Tool ABC] expert: e.g. IntelliJ expert, Git expert, etc. Helps other team members with matters related to the specific tool.
 * In charge of [Component XYZ]: e.g. In charge of Model, UI, Storage, etc. Note that being in charge of a component doesn't mean you are the only one who should be modifying that component. Rather, you are the one who's expected to, know that component best, review changes done to that component in v1.5-v1.6, act as the gatekeeper of its quality, help others when they face difficulties while modifying that component etc.
 
+## Team Structure - Egoless/Chief-Programmer
+Given the nature of this project – a school project with relatively low stakes, short-lived, and small, we mostly follow an egoless team structure. However, we acknowledge the risk of the team falling apart due to the absence of an authority figure to manage the team and resolve conflicts; hence, a single authoritative figure, the chief programmer – Sean Lim Kai Xiang will make major decisions, e.g. system architecture.
+
+In this structure, every team member assumes mostly equal responsibility and accountability. When any decision is required, consensus must be reached. This team structure is also known as a democratic team structure. This team structure usually finds a good solution to a relatively hard problem as all team members contribute ideas. When required to make major decisions, e.g. system architecture, the chief-programmer steps in.
 
 ***
 
