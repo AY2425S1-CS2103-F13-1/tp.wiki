@@ -11,15 +11,19 @@
 ***
 
 # Project Roles and Responsibilities:
-* Team lead: Responsible for overall project coordination.
-* Documentation (short for ‘in charge of documentation’): Responsible for the quality of various project documents.
-* Testing: Ensures the testing of the project is done properly and on time.
-* Code quality: Looks after code quality, ensures adherence to coding standards, etc.
-* Deliverables and deadlines: Ensure project deliverables are done on time and in the right format.
-* Integration: In charge of versioning of the code, maintaining the code repository, and integrating various parts of the software to create a whole.
-* Scheduling and tracking: In charge of defining, assigning, and tracking project tasks.
-* [Tool ABC] expert: e.g. IntelliJ expert, Git expert, etc. Helps other team members with matters related to the specific tool.
-* In charge of [Component XYZ]: e.g. In charge of Model, UI, Storage, etc. Note that being in charge of a component doesn't mean you are the only one who should be modifying that component. Rather, you are the one who's expected to, know that component best, review changes done to that component in v1.5-v1.6, act as the gatekeeper of its quality, help others when they face difficulties while modifying that component etc.
+* Team lead (Yang Zhi): Responsible for overall project coordination.
+* Documentation (Yang Zhi): Responsible for the quality of various project documents.
+* Scheduling and tracking (Yang Zhi): In charge of defining, assigning, and tracking project tasks.
+* Deliverables and deadlines (Yang Zhi): Ensure project deliverables are done on time and in the right format.
+* Code quality (Sean): Looks after code quality, ensures adherence to coding standards, etc.
+* Integration (Qian Bo): In charge of versioning of the code, maintaining the code repository, and integrating various parts of the software to create a whole.
+* Testing (Gavin): Ensures the testing of the project is done properly and on time.
+* In charge of `Storage` (Qian Bo/Sean)
+* In charge of `Logic` (Yi Heng)
+* In charge of `UI` (Gavin)
+* In charge of `Model` (Sean)
+
+Note that being in charge of a component doesn't mean the members are the only ones who should be modifying that component. Rather, they are the ones who are expected to, know that component best, review changes done to that component in v1.5-v1.6, act as the gatekeeper of its quality, help others when they face difficulties while modifying that component etc.
 
 ## Team Structure - Egoless/Chief-Programmer
 Given the nature of this project – a school project with relatively low stakes, short-lived, and small, we mostly follow an egoless team structure. However, we acknowledge the risk of the team falling apart due to the absence of an authority figure to manage the team and resolve conflicts; hence, a single authoritative figure, the chief programmer – Sean Lim Kai Xiang will make major decisions, e.g. system architecture.
