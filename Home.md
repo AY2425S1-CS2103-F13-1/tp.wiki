@@ -20,3 +20,10 @@
 * Scheduling and tracking: In charge of defining, assigning, and tracking project tasks.
 * [Tool ABC] expert: e.g. IntelliJ expert, Git expert, etc. Helps other team members with matters related to the specific tool.
 * In charge of [Component XYZ]: e.g. In charge of Model, UI, Storage, etc. Note that being in charge of a component doesn't mean you are the only one who should be modifying that component. Rather, you are the one who's expected to, know that component best, review changes done to that component in v1.5-v1.6, act as the gatekeeper of its quality, help others when they face difficulties while modifying that component etc.
+
+
+***
+
+# Git Workflow
+
+This project uses the [Feature Branch Flow](https://nus-cs2103-ay2425s1.github.io/website/se-book-adapted/chapters/revisionControl.html#feature-branch-flow) with rules set to protect the `master` branch. PRs are mandatory and at least 1 member requires review.
