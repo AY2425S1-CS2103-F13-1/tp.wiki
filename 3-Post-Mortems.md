@@ -13,7 +13,7 @@
 
 PS. Our Tech Lead is very experienced. Kudos to Sean for leading the overall design. We love Sean.
 
-# v1.4
+# v1.4 [TODO]
 
 ## Went well
 
