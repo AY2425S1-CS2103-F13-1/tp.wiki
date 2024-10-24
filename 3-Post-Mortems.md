@@ -12,3 +12,14 @@
 - Can be more proactive in sending each member's progress and updates ETA
 
 PS. Our Tech Lead is very experienced. Kudos to Sean for leading the overall design. We love Sean.
+
+# v1.4
+
+## Went well
+
+- 
+
+## Areas of improvements:
+
+- 
+
