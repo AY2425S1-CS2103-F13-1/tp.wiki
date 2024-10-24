@@ -1,3 +1,17 @@
+# Week 10
+ 1. Sean refactor the model merge by the weekend
+ 2. Sean fix the storage referential integrity issue
+ 3. Gavin to work on UI
+ 4. Change the split panel to always be in a split panel
+ 5. YZ to complete deleteTxn
+ 6. YH work on markTxn/unmarkTxn
+ 7. QB work on add new filters to the text list
+ 8. YH finish up txn category
+
+Deliverables:
+- Smoke test
+- Release v1.4 jars
+
 # Week 9 Action Items
 Agenda for Week 8 Meeting
 - Transition to Feature Branch Workflow
