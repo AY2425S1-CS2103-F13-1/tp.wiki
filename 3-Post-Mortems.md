@@ -1,12 +1,13 @@
-# v1.4 [TODO]
+# v1.4
 
 ## Went well
+- Everyone reviewed Yi Heng's PR to speed up merging
+- most PRs are reviewed and merged within a day
+- Almost everyone does a good job of testing
 
-- 
-
-## Areas of improvements:
-
-- 
+## Areas of improvement:
+- Development went into buffer day due to downtime of CodeCov that wasn't fixed by Gavin that could be done in an hour.
+- Documentation for `build.gradle` could have been done better.
 
 ---
 # v1.3
