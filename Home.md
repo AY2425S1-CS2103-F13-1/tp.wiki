@@ -3,7 +3,7 @@
 [Link to User Stories](https://github.com/orgs/AY2425S1-CS2103-F13-1/projects/2/views/1)
 
 ## Target Users: 
-> Tech-savvy students looking to track shared expenses and manage who owes what.
+> Tech-savvy NUS students looking to track shared expenses and manage who owes what.
 
 ## Value Proposition
 > SpleetWaise streamlines expense tracking for students, making it easy to record and monitor both personal and shared expenses. With features to keep track of balances with friends, it eliminates the confusion that often comes with managing shared costs, offering a clear, organized view of who has paid what. SpleetWaise provides students with a stress-free way to stay on top of their expenses and shared balances for peace of mind.
