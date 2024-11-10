@@ -12,4 +12,7 @@ To address known limitations and improve user experience in SpleetWaise, the fol
 4. **Implement duplicate detection improvements**  
    Duplicate detection in address book and transaction book can be ambiguous, as near match cases like "John Doe" and "john doe" might not be flagged correctly. We aim to refine duplicate detection to include near-match cases and provide warnings to avoid potential duplicate entries.
 
+5. **Improve storage path location in status bar**
+   Currently, status bar only show file path of address book. Although the file path of transaction book is in the same location, such path can be changed and the user may find it difficult to locate the file path of transaction book. We plan to add the file path of transaction book in the status bar for better clarity.
+
 These enhancements aim to improve usability, error handling, and functionality, enhancing the overall SpleetWaise experience for users.
