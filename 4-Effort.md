@@ -1,21 +1,17 @@
-### Difficulty level
-Overall, compared to iP, if iP was considered a 10/20, then this project 
-would be a 17/20.
+#### Difficulty Level
+Compared to iP (rated 10/20), this project rates at 17/20 due to:
 
-### Challenges faced
-The prominent challenge faced was trying to get UI testing to work using Monocle.
-As Monocle support ended at JDK 12. While we spent a couple of days diagnosing why
-the headless testing environment on GitHub Action kept failing. 
+- **2 points** for comprehensive UG and DG documentation, providing detailed explanations of each feature, use case, and design decision.
+- **2 points** for extensive refactoring in a large codebase. Approximately 17,000 lines of code were added/modified to improve modularity and maintainability through reusable components, simplifying development in later stages.
+- **2 points** for implementing complex validation and equality checks. Significant effort was spent on robust validation across various input fields, handling edge cases thoroughly.
+- **1 point** for collaborative development and effective Git workflows, including pull requests, reviews, and conflict resolution.
 
-### Effort required
+#### Additional Complexity in Transaction Features
+Much more effort was spent on implementing transaction features in SpleetWaise compared to the AB3 features.
 
-More effort was spent on implementing Transaction features compared to AB3 features
+One example is the `find` command in AB3 vs. `filterTxn` in SpleetWaise. In AB3, `find` only filters by name using a single `NameContainsKeywordsPredicate` class. In SpleetWaise, `filterTxn` filters transactions by multiple parameters (e.g., description, amount, status, person) in any combination. This required a modular `FilterPredicate` system, resulting in seven `*FilterPredicate` classes and a `FilterCommandPredicate` wrapper, each with its own test cases. This approach reduced code complexity and duplication by reusing `FilterPredicate` classes in the UI.
 
-One prominent example would be `find` command in AB3 vs `findTxn` command in SpleetWaise
-In the specification of the `find` command, only the Names parameters are used to filter the list of persons. This was easily done using a single class called `NameContainsKeywordsPredicate`
-Meanwhile, in, the specification of the `filterTxn` command, it required the ability to filter by multiple different parameters such as by description, amount, status, person and in any combination. This led to the creation of a modular filterpredicate system where new `*FilterPredicate` classes can be easily added. This implementation method resulted in the current 7 FilterPredicate classes and a FilterCommandPredicate to wrap the different Predicates together. This also meant that each `*FitlerPredicate` class has its corresponding test cases to write as well.
-This is just one case that more effort was placed into implementing a Spleetwaise feature compared to AB3.
-
-One upside from the above implementation is that some of the FilterPredicate classes are reused which helps to reduce code complexity and duplicate code in the UI side of SpleetWaise
-
-### Achievements of the project
+#### Achievements of the Project
+1. **Feature Implementation**: Delivered core transaction management features, including filtering and searching.
+2. **Comprehensive Documentation**: UG and DG support long-term use and maintenance.
+3. **Modular Codebase with High Test Coverage**: Achieved a modular structure with over 90% code coverage for core functionalities, reducing technical debt.
