@@ -4,7 +4,7 @@ Team Size: 5
     
 Search related commands such as `find` and `filterTxn` could be more intuitive by allowing partial matches and relaxing constraints on keywords. For instance, we aim to improve `find` so users can find contacts based on partial matches for not just `names`, but also `phone numbers`,`email`, `addresses`, `remark`, `tags`, etc. Similarly, the `filterTxn` command currently supports exacts matches for filter by `amount`, `person`, `date`, `status`, and `category`; only `description` support partial matching. We plan to explore partial matching for other parameters such as the `day`, `month`, `year` in `date`, making it easier for users to find transactions with similar or related keywords.
 
-### 2. Enhance specificity in error messages
+### 2. Enhance Specificity in Error Messages
 
 Currently, error messages may lack specificity, such as in the case of duplicate transactions - stating "Transaction already exists in the transaction book" without further details. We plan to enhance error messages to provide clear reasons for the error, helping users correct errors faster. For example, specify "Transaction already exists in the transaction book: duplicate fields with description, date and amount."
 
